@@ -87,9 +87,9 @@ SELECT
 FROM products
 INNER JOIN orders
     ON products.product_id = orders.product_id
+WHERE orders.order_status = 'Delivered'
 GROUP BY products.product_name
 ORDER BY total_units_sold DESC;
-
 -- 14. Customer spending analysis
 SELECT
     customers.customer_name,
